@@ -129,6 +129,20 @@ body img {
     );
 }
 
+.btn-primary {
+    background-color: #7136a8 !important;
+    border-color: #a855f7 !important;
+
+    color: white !important;
+    font-weight: bold;
+
+    padding: 10px 24px;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(113, 54, 168, 0.3);
+
+    transition: all 0.3s ease;
+}
 
 .btn-primary:active {
     transform: scale(0.96);
