@@ -111,9 +111,7 @@ body img {
     box-shadow: 0 0 12px rgba(160, 80, 255, 0.5);
 }
 
-.navbar-toggler:focus {
-    box-shadow: 0 0 8px #a855f7;
-}
+
 
 .site-header::after {
     content: "";
