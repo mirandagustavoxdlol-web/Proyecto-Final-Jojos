@@ -133,6 +133,22 @@ body img {
     transform: scale(0.96);
 }
 
+.cartas,
+.cartas2 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.cartas .card,
+.cartas2 .card {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 100%;
+}
 
 .cartas .card-body,
 .cartas2 .card-body {
