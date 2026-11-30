@@ -16,7 +16,14 @@
 }
 
 
-
+.card p {
+  background-color: #FFFFFF; 
+  color: #000000; 
+  border-left: 4px solid #FFD700;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
 
 
 .DisplayFlex {
