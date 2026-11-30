@@ -25,6 +25,8 @@
   margin-bottom: 20px;
 }
 
+
+
 .izquierda{
     display: flex;
     align-self: flex-start;
@@ -110,7 +112,6 @@ body img {
     background-color: #7136a8;
     box-shadow: 0 0 12px rgba(160, 80, 255, 0.5);
 }
-
 
 
 .site-header::after {
