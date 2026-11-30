@@ -113,7 +113,6 @@ body img {
     box-shadow: 0 0 12px rgba(160, 80, 255, 0.5);
 }
 
-
 .site-header::after {
     content: "";
     display: block;
@@ -128,19 +127,6 @@ body img {
         #d6a23a 30px,
         #d6a23a 40px
     );
-}
-
-@media (max-width: 991px) {
-
-    .navbar-nav {
-        padding-top: 15px;
-    }
-
-    .navbar-nav .nav-link {
-        margin-left: 0;
-        margin-bottom: 5px;
-    }
-
 }
 
 .btn-primary {
