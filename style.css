@@ -204,6 +204,15 @@ q
     text-align: center;
 }
 
+@media (max-width: 768px) {
+    .izquierda,
+    .derecha {
+        flex-direction: column;
+        width: 95%;
+        gap: 15px;
+        margin: 20px auto;
+    }
+
     .izquierda img,
     .derecha img {
         width: 100%;
@@ -215,4 +224,4 @@ q
     .derecha h2 {
         font-size: 18px;
     }
-
+}
